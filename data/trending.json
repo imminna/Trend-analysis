@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T01:07:14.843775+00:00",
+  "updated_at": "2026-12-02T01:16:44.533686+00:00",
   "topics": [
     {
-      "tag": "#旅遊",
+      "tag": "#台灣",
       "count": 30,
-      "trend_score": 1612.68,
-      "total_likes": 213800,
+      "trend_score": 1847.26,
+      "total_likes": 244900,
       "total_comments": 0,
       "source": [
         "google_trends"
@@ -14,16 +14,16 @@
       "change": "+100%"
     },
     {
-      "tag": "#automation",
-      "count": 1,
-      "trend_score": 34.7,
-      "total_likes": 4600,
+      "tag": "#科技",
+      "count": 30,
+      "trend_score": 1307.94,
+      "total_likes": 173400,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 2,
-      "change": "+2%"
+      "change": "+71%"
     },
     {
       "tag": "#ChatGPT",
@@ -126,7 +126,7 @@
       "change": "+0%"
     },
     {
-      "tag": "#台灣",
+      "tag": "#automation",
       "count": 0,
       "trend_score": 0.0,
       "total_likes": 0,
@@ -136,7 +136,7 @@
       "change": "+0%"
     },
     {
-      "tag": "#科技",
+      "tag": "#美食",
       "count": 0,
       "trend_score": 0.0,
       "total_likes": 0,
@@ -146,7 +146,7 @@
       "change": "+0%"
     },
     {
-      "tag": "#美食",
+      "tag": "#旅遊",
       "count": 0,
       "trend_score": 0.0,
       "total_likes": 0,
