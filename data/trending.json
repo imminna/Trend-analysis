@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T20:01:03.099120+00:00",
+  "updated_at": "2026-12-10T13:04:27.161242+00:00",
   "topics": [
     {
-      "tag": "#台灣",
+      "tag": "#旅遊",
       "count": 30,
-      "trend_score": 1811.81,
-      "total_likes": 240200,
+      "trend_score": 1555.35,
+      "total_likes": 206200,
       "total_comments": 0,
       "source": [
         "google_trends"
@@ -14,151 +14,145 @@
       "change": "+100%"
     },
     {
-      "tag": "#科技",
+      "tag": "#Gemini",
       "count": 30,
-      "trend_score": 1229.5,
-      "total_likes": 163000,
+      "trend_score": 1363.01,
+      "total_likes": 180700,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 2,
-      "change": "+68%"
+      "change": "+88%"
     },
     {
-      "tag": "#Claude",
+      "tag": "#科技",
       "count": 30,
-      "trend_score": 1152.56,
-      "total_likes": 152800,
+      "trend_score": 1241.57,
+      "total_likes": 164600,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 3,
-      "change": "+64%"
+      "change": "+80%"
     },
     {
-      "tag": "#Gemini",
+      "tag": "#Claude",
       "count": 30,
+      "trend_score": 1239.3,
+      "total_likes": 164300,
+      "total_comments": 0,
+      "source": [
+        "google_trends"
+      ],
+      "rank": 4,
+      "change": "+80%"
+    },
+    {
+      "tag": "#Grok",
+      "count": 29,
       "trend_score": 1047.71,
       "total_likes": 138900,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
-      "rank": 4,
-      "change": "+58%"
-    },
-    {
-      "tag": "#Grok",
-      "count": 30,
-      "trend_score": 1030.36,
-      "total_likes": 136600,
-      "total_comments": 0,
-      "source": [
-        "google_trends"
-      ],
       "rank": 5,
-      "change": "+57%"
+      "change": "+67%"
     },
     {
-      "tag": "#LLM",
-      "count": 22,
-      "trend_score": 911.19,
-      "total_likes": 120800,
+      "tag": "#Copilot",
+      "count": 25,
+      "trend_score": 853.86,
+      "total_likes": 113200,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 6,
-      "change": "+50%"
+      "change": "+55%"
     },
     {
-      "tag": "#Copilot",
-      "count": 21,
-      "trend_score": 839.53,
-      "total_likes": 111300,
+      "tag": "#LLM",
+      "count": 24,
+      "trend_score": 648.69,
+      "total_likes": 86000,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 7,
-      "change": "+46%"
+      "change": "+42%"
     },
     {
-      "tag": "#ChatGPT",
+      "tag": "#美食",
       "count": 30,
-      "trend_score": 785.22,
-      "total_likes": 104100,
+      "trend_score": 647.94,
+      "total_likes": 85900,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 8,
-      "change": "+43%"
+      "change": "+42%"
     },
     {
-      "tag": "#美食",
-      "count": 30,
-      "trend_score": 574.77,
-      "total_likes": 76200,
+      "tag": "#生成式AI",
+      "count": 13,
+      "trend_score": 205.17,
+      "total_likes": 27200,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 9,
-      "change": "+32%"
+      "change": "+13%"
     },
     {
-      "tag": "#生成式AI",
-      "count": 10,
-      "trend_score": 464.64,
-      "total_likes": 61600,
+      "tag": "#AGI",
+      "count": 2,
+      "trend_score": 86.74,
+      "total_likes": 11500,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 10,
-      "change": "+26%"
+      "change": "+6%"
     },
     {
-      "tag": "#AGI",
-      "count": 3,
-      "trend_score": 150.1,
-      "total_likes": 19900,
+      "tag": "#ChatGPT",
+      "count": 0,
+      "trend_score": 0.0,
+      "total_likes": 0,
       "total_comments": 0,
-      "source": [
-        "google_trends"
-      ],
+      "source": [],
       "rank": 11,
-      "change": "+8%"
-    },
-    {
-      "tag": "#AItools",
-      "count": 1,
-      "trend_score": 75.43,
-      "total_likes": 10000,
-      "total_comments": 0,
-      "source": [
-        "google_trends"
-      ],
-      "rank": 12,
-      "change": "+4%"
-    },
-    {
-      "tag": "#automation",
-      "count": 7,
-      "trend_score": 59.59,
-      "total_likes": 7900,
-      "total_comments": 0,
-      "source": [
-        "google_trends"
-      ],
-      "rank": 13,
-      "change": "+3%"
+      "change": "+0%"
     },
     {
       "tag": "#AIjobs",
+      "count": 0,
+      "trend_score": 0.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "source": [],
+      "rank": 12,
+      "change": "+0%"
+    },
+    {
+      "tag": "#AItools",
+      "count": 0,
+      "trend_score": 0.0,
+      "total_likes": 0,
+      "total_comments": 0,
+      "source": [],
+      "rank": 13,
+      "change": "+0%"
+    },
+    {
+      "tag": "#automation",
       "count": 0,
       "trend_score": 0.0,
       "total_likes": 0,
@@ -168,7 +162,7 @@
       "change": "+0%"
     },
     {
-      "tag": "#旅遊",
+      "tag": "#台灣",
       "count": 0,
       "trend_score": 0.0,
       "total_likes": 0,
