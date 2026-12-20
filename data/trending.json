@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20T03:45:01.945217+00:00",
+  "updated_at": "2026-12-20T11:41:55.185801+00:00",
   "topics": [
     {
       "tag": "#台灣",
       "count": 30,
-      "trend_score": 1783.15,
-      "total_likes": 236400,
+      "trend_score": 1822.37,
+      "total_likes": 241600,
       "total_comments": 0,
       "source": [
         "google_trends"
@@ -16,32 +16,32 @@
     {
       "tag": "#旅遊",
       "count": 30,
-      "trend_score": 1546.3,
-      "total_likes": 205000,
+      "trend_score": 1605.14,
+      "total_likes": 212800,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 2,
-      "change": "+87%"
+      "change": "+88%"
     },
     {
       "tag": "#ChatGPT",
       "count": 30,
-      "trend_score": 1242.32,
-      "total_likes": 164700,
+      "trend_score": 1293.61,
+      "total_likes": 171500,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 3,
-      "change": "+70%"
+      "change": "+71%"
     },
     {
-      "tag": "#Gemini",
+      "tag": "#美食",
       "count": 30,
-      "trend_score": 1199.33,
-      "total_likes": 159000,
+      "trend_score": 1223.46,
+      "total_likes": 162200,
       "total_comments": 0,
       "source": [
         "google_trends"
@@ -50,98 +50,100 @@
       "change": "+67%"
     },
     {
-      "tag": "#Claude",
+      "tag": "#Gemini",
       "count": 30,
-      "trend_score": 1006.23,
-      "total_likes": 133400,
+      "trend_score": 1212.9,
+      "total_likes": 160800,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 5,
-      "change": "+56%"
+      "change": "+67%"
     },
     {
-      "tag": "#Grok",
+      "tag": "#Claude",
       "count": 30,
-      "trend_score": 964.74,
-      "total_likes": 127900,
+      "trend_score": 1047.71,
+      "total_likes": 138900,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 6,
-      "change": "+54%"
+      "change": "+57%"
     },
     {
-      "tag": "#美食",
+      "tag": "#Grok",
       "count": 30,
-      "trend_score": 902.13,
-      "total_likes": 119600,
+      "trend_score": 1047.71,
+      "total_likes": 138900,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 7,
-      "change": "+51%"
+      "change": "+57%"
     },
     {
       "tag": "#科技",
       "count": 30,
-      "trend_score": 842.55,
-      "total_likes": 111700,
+      "trend_score": 819.16,
+      "total_likes": 108600,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 8,
-      "change": "+47%"
+      "change": "+45%"
     },
     {
-      "tag": "#Copilot",
+      "tag": "#LLM",
       "count": 21,
-      "trend_score": 392.99,
-      "total_likes": 52100,
+      "trend_score": 368.09,
+      "total_likes": 48800,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 9,
-      "change": "+22%"
+      "change": "+20%"
     },
     {
-      "tag": "#LLM",
-      "count": 15,
-      "trend_score": 273.81,
-      "total_likes": 36300,
+      "tag": "#Copilot",
+      "count": 21,
+      "trend_score": 333.4,
+      "total_likes": 44200,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 10,
-      "change": "+15%"
+      "change": "+18%"
     },
     {
       "tag": "#生成式AI",
-      "count": 4,
-      "trend_score": 175.75,
-      "total_likes": 23300,
+      "count": 6,
+      "trend_score": 239.11,
+      "total_likes": 31700,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 11,
-      "change": "+10%"
+      "change": "+13%"
     },
     {
       "tag": "#AGI",
-      "count": 0,
-      "trend_score": 0.0,
-      "total_likes": 0,
+      "count": 1,
+      "trend_score": 52.8,
+      "total_likes": 7000,
       "total_comments": 0,
-      "source": [],
+      "source": [
+        "google_trends"
+      ],
       "rank": 12,
-      "change": "+0%"
+      "change": "+3%"
     },
     {
       "tag": "#AIjobs",
