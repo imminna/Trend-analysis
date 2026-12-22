@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:18:29.339877+00:00",
+  "updated_at": "2026-12-22T00:06:34.999791+00:00",
   "overall": {
     "positive": 0.0,
     "neutral": 100.0,
@@ -38,7 +38,7 @@
     },
     "#AGI": {
       "positive": 0.0,
-      "neutral": 100.0,
+      "neutral": 0.0,
       "negative": 0.0
     },
     "#生成式AI": {
