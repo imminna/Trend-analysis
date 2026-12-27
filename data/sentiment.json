@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:43:53.235315+00:00",
+  "updated_at": "2026-12-27T21:56:07.364565+00:00",
   "overall": {
     "positive": 0.0,
     "neutral": 100.0,
@@ -58,7 +58,7 @@
     },
     "#automation": {
       "positive": 0.0,
-      "neutral": 0.0,
+      "neutral": 100.0,
       "negative": 0.0
     },
     "#台灣": {
