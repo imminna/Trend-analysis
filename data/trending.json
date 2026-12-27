@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T04:26:20.578821+00:00",
+  "updated_at": "2026-12-27T12:43:53.226989+00:00",
   "topics": [
     {
       "tag": "#台灣",
       "count": 30,
-      "trend_score": 1851.03,
-      "total_likes": 245400,
+      "trend_score": 1824.63,
+      "total_likes": 241900,
       "total_comments": 0,
       "source": [
         "google_trends"
@@ -16,132 +16,134 @@
     {
       "tag": "#旅遊",
       "count": 30,
-      "trend_score": 1527.44,
-      "total_likes": 202500,
+      "trend_score": 1467.85,
+      "total_likes": 194600,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 2,
-      "change": "+83%"
+      "change": "+80%"
     },
     {
       "tag": "#美食",
       "count": 30,
-      "trend_score": 1090.71,
-      "total_likes": 144600,
+      "trend_score": 1099.76,
+      "total_likes": 145800,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 3,
-      "change": "+59%"
+      "change": "+60%"
     },
     {
       "tag": "#Gemini",
       "count": 30,
-      "trend_score": 1089.2,
-      "total_likes": 144400,
+      "trend_score": 1095.23,
+      "total_likes": 145200,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 4,
-      "change": "+59%"
+      "change": "+60%"
     },
     {
       "tag": "#ChatGPT",
       "count": 30,
-      "trend_score": 1035.64,
-      "total_likes": 137300,
+      "trend_score": 1085.43,
+      "total_likes": 143900,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 5,
-      "change": "+56%"
+      "change": "+59%"
     },
     {
       "tag": "#科技",
       "count": 30,
-      "trend_score": 963.23,
-      "total_likes": 127700,
+      "trend_score": 991.9,
+      "total_likes": 131500,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 6,
-      "change": "+52%"
+      "change": "+54%"
     },
     {
       "tag": "#Grok",
       "count": 29,
-      "trend_score": 727.89,
-      "total_likes": 96500,
+      "trend_score": 969.27,
+      "total_likes": 128500,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 7,
-      "change": "+39%"
+      "change": "+53%"
     },
     {
       "tag": "#Claude",
       "count": 30,
-      "trend_score": 693.2,
-      "total_likes": 91900,
+      "trend_score": 718.09,
+      "total_likes": 95200,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 8,
-      "change": "+37%"
+      "change": "+39%"
     },
     {
       "tag": "#LLM",
-      "count": 18,
-      "trend_score": 418.63,
-      "total_likes": 55500,
+      "count": 21,
+      "trend_score": 377.15,
+      "total_likes": 50000,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 9,
-      "change": "+23%"
+      "change": "+21%"
     },
     {
       "tag": "#Copilot",
-      "count": 18,
-      "trend_score": 249.67,
-      "total_likes": 33100,
+      "count": 21,
+      "trend_score": 289.65,
+      "total_likes": 38400,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 10,
-      "change": "+13%"
+      "change": "+16%"
     },
     {
       "tag": "#生成式AI",
-      "count": 2,
-      "trend_score": 56.57,
-      "total_likes": 7500,
+      "count": 3,
+      "trend_score": 187.82,
+      "total_likes": 24900,
       "total_comments": 0,
       "source": [
         "google_trends"
       ],
       "rank": 11,
-      "change": "+3%"
+      "change": "+10%"
     },
     {
       "tag": "#AGI",
-      "count": 0,
-      "trend_score": 0.0,
-      "total_likes": 0,
+      "count": 2,
+      "trend_score": 100.32,
+      "total_likes": 13300,
       "total_comments": 0,
-      "source": [],
+      "source": [
+        "google_trends"
+      ],
       "rank": 12,
-      "change": "+0%"
+      "change": "+5%"
     },
     {
       "tag": "#AIjobs",
